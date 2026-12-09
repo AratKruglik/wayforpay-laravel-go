@@ -1,0 +1,15 @@
+{
+    "content_type": "application/x-www-form-urlencoded",
+    "raw_body": "merchantAccount=test_merch_n1&orderReference=ORD123&transactionStatus=Approved&merchantSignature=abc&amount[]=1",
+    "listener": null,
+    "status": 400,
+    "response": {
+        "status": "error",
+        "message": "Invalid webhook field: amount"
+    },
+    "error": {
+        "class": "APIError",
+        "message": "Invalid webhook field: amount"
+    },
+    "dispatched": false
+}
