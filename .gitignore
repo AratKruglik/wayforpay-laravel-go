@@ -1,3 +1,5 @@
 /.superpowers/
 .DS_Store
 /coverage.out
+.claude/
+/docs/superpowers/
